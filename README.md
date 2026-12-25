@@ -2,7 +2,7 @@
 
 **When the build hands a component its inputs, the editor goes blind. This is a Vite plugin with a twin inside the TypeScript server, so the editor sees what the build injects.**
 
-> An experiment from February 2026: six days, 42 commits. It is not maintained, it is not on npm, and it will not go further. The idea lives on in [death-by-a-thousand-cuts](https://github.com/everything-dies/death-by-a-thousand-cuts).
+> An experiment from February 2026: six days and 42 commits of code. It is not maintained, it is not on npm, and it will not go further. The idea lives on in [death-by-a-thousand-cuts](https://github.com/everything-dies/death-by-a-thousand-cuts).
 
 **[Open the sandbox](https://everything-dies.github.io/no-joy/)**
 
@@ -64,7 +64,7 @@ A plugin for the TypeScript server does that ([`src/ts-plugin/index.ts`](src/ts-
 
 ## Where it stopped
 
-The views are not free of hooks. In the sandbox, one view calls `useEffect` to load its list, and another calls `useParams`. Taking those last hooks out of product code is what came next.
+The views are not free of hooks. In the sandbox, two views call `useEffect` to load their lists, and another calls `useParams`. Taking those last hooks out of product code is what came next.
 
 In December 2026 the idea became [death-by-a-thousand-cuts](https://github.com/everything-dies/death-by-a-thousand-cuts): the same folder with more layers (state, handlers, forms, access rules, flags), and product code that calls no hooks at all.
 
